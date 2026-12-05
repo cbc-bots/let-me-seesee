@@ -1,0 +1,19 @@
+{
+  "name": "let-me-seesee",
+  "version": "1.0.0",
+  "description": "PoseWear local AI virtual try-on studio integrated with TokenDance gateway (Seedream 5.5 / Qwen Image 2.1 / MiniMax H3) and zero-dependency proxy server.",
+  "license": "MIT",
+  "type": "module",
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/cbc-bots/let-me-seesee.git"
+  },
+  "scripts": {
+    "start": "node server.mjs",
+    "test": "node test/verify.mjs",
+    "test:offline": "node test/verify.mjs --offline"
+  }
+}
